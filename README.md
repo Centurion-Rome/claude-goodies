@@ -1,12 +1,19 @@
 # claude-goodies
 
-A collection of goodies for [Claude Code](https://claude.com/claude-code): custom themes and other small extras.
+A collection of goodies for [Claude Code](https://claude.com/claude-code): custom themes, recommended mods and other small extras.
 
 ## Contents
 
 | Path | What |
 |------|------|
 | `themes/monokai.json` | Monokai color theme |
+| `mods/cc-intelligent-ui.md` | CC Intelligent UI: answers rendered as typeset images (tables, math, charts) |
+| `mods/flightdeck.md` | Flightdeck: live agent dashboard pane (context, cost, permissions, subagents) |
+| `mods/plan-progress.md` | plan-progress: Claude's plan as live progress bars |
+
+## Mods
+
+Each file in `mods/` has a link, a description and install commands for the Claude Code CLI.
 
 ## Installing a theme
 
